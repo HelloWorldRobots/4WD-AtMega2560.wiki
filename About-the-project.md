@@ -32,6 +32,11 @@ LiquidCrystal - "Included with Arduino IDE"
 Shift register - https://github.com/Simsso/ShiftRegister74HC595
 Light Sensor - https://github.com/alextaujenis/RBD_LightSensor
 
+
+The App was created using mit app inventor (Search it up online).. A Kotlin Version is coming soon.. 
+For now here is the screenshot of the code of the app:
+
+
 Circuit Would be Uploaded Soon..
 
   
