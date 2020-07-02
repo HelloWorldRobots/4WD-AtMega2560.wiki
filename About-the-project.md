@@ -35,7 +35,7 @@ Light Sensor - https://github.com/alextaujenis/RBD_LightSensor
 
 The App was created using mit app inventor (Search it up online).. A Kotlin Version is coming soon.. 
 For now here is the screenshot of the code of the app:
-
+![](![image](https://user-images.githubusercontent.com/67485645/86402899-a1837380-bc7a-11ea-9776-89524b72af9a.png))
 
 Circuit Would be Uploaded Soon..
 
