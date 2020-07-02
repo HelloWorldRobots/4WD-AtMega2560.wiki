@@ -14,12 +14,11 @@ Manual - Bluetooth Mode
 6) Claw (Coming Soon)
 
 Autonomous Modes
-	1) Follow the Object (Ultrasonic Based)  - Follow an object based on it’s distance from   
-the robot
+	1) Follow the Object (Ultrasonic Based)  - Follow an object based on it’s distance from the robot
 	2) Avoid Obstacles 
-3) Maze  - Goes to a point
-4) DesiredPickAndLeave (Coming Soon)
-5) AI mode (Coming Soon)
+        3) Maze  - Goes to a point
+        4) DesiredPickAndLeave (Coming Soon)
+        5) AI mode (Coming Soon)
 
      
 LCD-Menu (Uses a 16x2 LCD to Select the Modes) 
