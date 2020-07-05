@@ -29,7 +29,6 @@ Uses 4 Hobby Motor’s for better off-roading (4WD);
 Library Used for the Code:
 
 LiquidCrystal - "Included with Arduino IDE"
-Shift register - https://github.com/Simsso/ShiftRegister74HC595
 Light Sensor - https://github.com/alextaujenis/RBD_LightSensor
 
 
